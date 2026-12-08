@@ -1,0 +1,6 @@
+.DS_Store
+*.log
+*.bak
+tests/site/
+vendor/
+node_modules/
