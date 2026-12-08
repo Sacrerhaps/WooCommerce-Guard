@@ -1,6 +1,6 @@
 # WooCommerce Guard
 
-[![tests](https://github.com/Sacrerhaps/woocommerce-guard/actions/workflows/tests.yml/badge.svg)](https://github.com/Sacrerhaps/woocommerce-guard/actions/workflows/tests.yml)
+[![tests](https://github.com/Sacrerhaps/WooCommerce-Guard/actions/workflows/tests.yml/badge.svg)](https://github.com/Sacrerhaps/WooCommerce-Guard/actions/workflows/tests.yml)
 
 A must-use plugin that keeps a WooCommerce store from failing badly when WooCommerce itself cannot load. It turns WooCommerce back on when that is safe, shows visitors a proper 503 maintenance page when it is not, keeps the admin reachable, and emails you.
 
